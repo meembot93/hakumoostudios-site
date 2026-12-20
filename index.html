@@ -60,16 +60,10 @@ header .wrap{
   gap:16px;padding-block:12px;flex-wrap:wrap;
 }
 .brand{
-  display:inline-flex;align-items:center;gap:12px;
+  display:inline-flex;align-items:center;
   text-decoration:none;
 }
-.brand img{width:40px;height:40px;flex-shrink:0}
-.brand-text{
-  display:flex;flex-direction:column;line-height:1.05;
-  font-family:"Plus Jakarta Sans",system-ui,sans-serif;
-}
-.brand-name{font-weight:800;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
-.brand-sub{font-weight:600;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+.brand img{height:40px;width:auto;display:block}
 
 nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 nav a{
@@ -91,8 +85,8 @@ nav a.nav-pill:hover{background:rgba(230,181,92,.16);border-color:var(--gold);co
   position:relative;overflow:hidden;
   padding-block:clamp(48px,7vw,96px);
   background:
-    radial-gradient(60% 70% at 78% 35%,rgba(37,59,106,.45),transparent 70%),
-    radial-gradient(45% 55% at 18% 15%,rgba(230,181,92,.09),transparent 65%),
+    radial-gradient(60% 70% at 78% 35%,rgba(104,184,240,.14),transparent 68%),
+    radial-gradient(45% 55% at 18% 15%,rgba(230,181,92,.10),transparent 65%),
     var(--bg);
 }
 .hero .wrap{
@@ -256,7 +250,7 @@ footer .wrap{
   gap:20px;flex-wrap:wrap;
 }
 .foot-left{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.foot-left img{width:28px;height:28px;opacity:.9}
+.foot-left img{height:22px;width:auto;opacity:.92}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 .foot-links a{text-decoration:none;color:var(--mute);transition:color .2s}
 .foot-links a:hover{color:var(--gold)}
@@ -276,12 +270,8 @@ footer .wrap{
 <body>
 <header class="band">
   <div class="wrap">
-    <a class="brand" href="./">
-      <img src="img/logo-crescent-calf.svg" width="40" height="40" alt="">
-      <span class="brand-text">
-        <span class="brand-name">Hakumoo</span>
-        <span class="brand-sub">Studios</span>
-      </span>
+    <a class="brand" href="./" aria-label="Hakumoo Studios home">
+      <img src="img/logo-hakumoo-wordmark.svg" width="152" height="40" alt="Hakumoo Studios">
     </a>
     <nav aria-label="Main">
       <a href="#games">Games</a>
@@ -397,7 +387,7 @@ footer .wrap{
 <footer class="band">
   <div class="wrap">
     <div class="foot-left">
-      <img src="img/logo-crescent-calf.svg" width="28" height="28" alt="">
+      <img src="img/logo-hakumoo-mark.svg" width="38" height="22" alt="">
       <span>Hakumoo Studios is the games label of Hakumoo Solutions LLC · 5900 Balcones Dr Ste 100, Austin, TX 78731 · © 2026</span>
     </div>
     <div class="foot-links">

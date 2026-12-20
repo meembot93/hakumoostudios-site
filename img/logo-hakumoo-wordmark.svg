@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434 114" fill="none" role="img" aria-label="Hakumoo Studios">
+  <!-- Custom geometric vector wordmark: H A K U M -->
+  <g fill="#F5F2EB">
+    <!-- H -->
+    <path d="M12 14H22.5V34.5H45.5V14H56V66H45.5V44H22.5V66H12V14Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M88.5 13.5H97.5L118 66H106.8L102.6 54.6H83.4L79.2 66H68L88.5 13.5ZM99.4 45.4L93 27.6L86.6 45.4H99.4Z"/>
+    <!-- K -->
+    <path d="M128 14H138.5V37.2L160.2 14H173.2L151.4 37.2L174.5 66H161.4L144 43.8L138.5 49.6V66H128V14Z"/>
+    <!-- U -->
+    <path d="M184 14H194.5V45.5C194.5 52.8 199.1 57 206.5 57C213.9 57 218.5 52.8 218.5 45.5V14H229V46C229 59.2 219.9 67 206.5 67C193.1 67 184 59.2 184 46V14Z"/>
+    <!-- M -->
+    <path d="M242 14H253.8L271.5 46.8L289.2 14H301V66H290.8V31.5L275.4 59.5H267.6L252.2 31.5V66H242V14Z"/>
+  </g>
+
+  <!-- Linked Infinity-OO VR Lenses (shifted right to x=304) -->
+  <g transform="translate(300 2)">
+    <path d="M 55.2 23.1 A 22 22 0 1 0 54.6 53.5 C 61.5 46.8 70.5 29.2 77.4 22.5 A 22 22 0 1 1 76.8 52.9" stroke="#F5F2EB" stroke-width="10" stroke-linecap="butt" stroke-linejoin="round"/>
+    <!-- Left lens -->
+    <path d="M 27.6 34.4 A 12 12 0 0 1 39.2 26" stroke="#E6B55C" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 50.4 41.6 A 12 12 0 0 1 38.8 50" stroke="#68B8F0" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M44.5 28.5C45.2 31.8 46.2 32.8 49.5 33.5C46.2 34.2 45.2 35.2 44.5 38.5C43.8 35.2 42.8 34.2 39.5 33.5C42.8 32.8 43.8 31.8 44.5 28.5Z" fill="#68B8F0"/>
+    <path d="M33.2 39.2C33.7 41.4 34.4 42.1 36.6 42.6C34.4 43.1 33.7 43.8 33.2 46C32.7 43.8 32 43.1 29.8 42.6C32 42.1 32.7 41.4 33.2 39.2Z" fill="#E6B55C"/>
+    <!-- Right lens -->
+    <path d="M 81.6 34.4 A 12 12 0 0 1 93.2 26" stroke="#E6B55C" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 104.4 41.6 A 12 12 0 0 1 92.8 50" stroke="#68B8F0" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M98.5 28.5C99.2 31.8 100.2 32.8 103.5 33.5C100.2 34.2 99.2 35.2 98.5 38.5C97.8 35.2 96.8 34.2 93.5 33.5C96.8 32.8 97.8 31.8 98.5 28.5Z" fill="#68B8F0"/>
+    <path d="M87.2 39.2C87.7 41.4 88.4 42.1 90.6 42.6C88.4 43.1 87.7 43.8 87.2 46C86.7 43.8 86 43.1 83.8 42.6C86 42.1 86.7 41.4 87.2 39.2Z" fill="#E6B55C"/>
+  </g>
+
+  <!-- STUDIOS sub-wordmark -->
+  <text x="221.5" y="100" text-anchor="middle" fill="#F5F2EB" opacity=".88" font-family="'Plus Jakarta Sans','Inter',system-ui,sans-serif" font-size="18" font-weight="600" letter-spacing="11">STUDIOS</text>
+</svg>

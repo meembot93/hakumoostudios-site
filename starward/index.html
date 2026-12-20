@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sky:#0a1226;--sky2:#14213f;--ink:#e9e4d6;--mute:#b7b3a6;--gold:#e2b866;--line:rgba(226,184,102,.35);--glass:rgba(24,37,70,.72)}
+:root{color-scheme:dark;--sky:#0a1226;--sky2:#14213f;--ink:#e9e4d6;--mute:#b7b3a6;--gold:#e2b866;--gold2:#a77a35;--line:rgba(226,184,102,.35);--glass:rgba(24,37,70,.72)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.65 Lora,Georgia,serif;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
@@ -27,16 +27,19 @@ a{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset
 .tag{font:600 clamp(20px,2.2vw,26px)/1.3 Cinzel,Georgia,serif;margin:14px 0 16px}
 .lede{color:var(--mute);margin:0 0 26px;max-width:42ch}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;text-decoration:none;font-weight:600}
-.btn.p{background:linear-gradient(180deg,#f0cf85,#b8873d);color:#1b1206}
-.btn.s{border:1px solid var(--line);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;text-decoration:none;font:600 14px/1.2 Cinzel,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--gold2);box-shadow:inset 0 0 0 3px var(--sky),inset 0 0 0 4px rgba(226,184,102,.45);position:relative}
+.btn::before,.btn::after{content:"";position:absolute;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);top:calc(50% - 4px);background:var(--sky)}
+.btn::before{left:-4px}.btn::after{right:-4px}
+.btn.p{background:linear-gradient(180deg,#f0cf85,#b8873d);color:#1b1206;box-shadow:inset 0 0 0 3px #e7c47c,inset 0 0 0 4px rgba(27,18,6,.35)}
+.btn.s{color:var(--gold)}
+.btn.s:hover{background:rgba(226,184,102,.08)}
 .pill{font-size:14px;color:var(--mute);margin-top:14px}
-.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000}
+.shot{border-radius:2px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000}
 h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;color:var(--gold);letter-spacing:.02em}
 .sec{padding-block:clamp(40px,6vw,88px);border-top:1px solid rgba(226,184,102,.18)}
 .intro{max-width:62ch;color:var(--mute);margin:0 0 32px}
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.feat{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:22px}
+.feat{background:var(--glass);border:1px solid var(--line);box-shadow:inset 0 0 0 4px var(--sky),inset 0 0 0 5px rgba(226,184,102,.2);padding:26px}
 .feat h3{font:600 19px/1.25 Cinzel,Georgia,serif;margin:0 0 8px}
 .feat p{margin:0;color:var(--mute);font-size:16px}
 .eras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -95,7 +98,7 @@ footer a{color:var(--mute)}
 </div></section>
 
 <div class="moon" aria-hidden="true"></div>
-<footer>Starward by Hakumoo Studios, the games label of Hakumoo Solutions LLC · <a href="privacy/">Privacy policy</a> · <a href="mailto:nolan@hakumoosolutions.com">nolan@hakumoosolutions.com</a></footer>
+<footer>Starward by Hakumoo Studios, the games label of Hakumoo Solutions LLC · <a href="privacy/">Privacy policy</a> · <a href="mailto:starward@hakumoosolutions.com">starward@hakumoosolutions.com</a></footer>
 
 <script>
 {

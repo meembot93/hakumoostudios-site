@@ -21,19 +21,23 @@ a{color:inherit}
 header.band{border-bottom:1px solid var(--line);padding-block:14px}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .logo{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{width:14px;height:14px;background:var(--acc);border-radius:3px;display:inline-block}
+.logo i{width:14px;height:14px;background:var(--acc);display:inline-block}
 nav{display:flex;gap:6px;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
-nav a:hover,nav a:focus-visible{background:var(--panel);outline:none}
+nav{gap:22px}
+nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center;background:linear-gradient(var(--acc),var(--acc)) 0 calc(100% - 10px)/0 2px no-repeat;transition:background-size .2s}
+nav a:hover,nav a:focus-visible{background-size:100% 2px;outline:none}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
 h1{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.03em;margin:0 0 20px;font-weight:800}
 .lede{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:34ch;margin:0 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
-.btn.p{background:var(--acc);color:#fff}
-.btn.s{border:1.5px solid var(--ink)}
-.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.shot{border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);background:#0b0f1c}
+.btns{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.55em;min-height:48px;font-weight:700;text-decoration:none;font-size:17px;letter-spacing:-.005em;border-bottom:2px solid currentColor;padding:12px 0 6px}
+.btn::after{content:"\2192";transition:transform .2s}
+.btn:hover::after{transform:translateX(5px)}
+.btn.p{color:var(--acc)}
+.btn.s{color:inherit;border-bottom-color:var(--line)}
+.btn.s:hover{border-bottom-color:currentColor}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.shot{border-radius:2px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);background:#0b0f1c}
 .shot figcaption{font-size:13px;color:#b9c0d4;padding:10px 16px;background:#0b0f1c}
 .venture{background:var(--ink);color:var(--bg)}
 .venture .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
@@ -43,10 +47,10 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.03em;margin:
 .facts{list-style:none;margin:0;padding:0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
 .facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
 .facts b{font-weight:500;opacity:.7}
-.venture a.btn.s{border-color:var(--bg)}
+.venture .btn.s{border-bottom-color:color-mix(in srgb,var(--bg) 35%,transparent)}.venture .btn.s:hover{border-bottom-color:var(--bg)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
 .contact h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1.05;margin:0}
-.card{background:var(--panel);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.card{border-top:2px solid var(--ink);padding:clamp(18px,2.5vw,26px) 0 0}
 .card dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px 16px}
 .card dt{color:var(--mute)}.card dd{margin:0;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:var(--mute)}
@@ -91,7 +95,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="band contact" id="contact"><div class="wrap">
   <h2>Contact</h2>
   <div class="card"><dl>
-    <dt>Email</dt><dd><a href="mailto:nolan@hakumoosolutions.com">nolan@hakumoosolutions.com</a></dd>
+    <dt>Email</dt><dd><a href="mailto:starward@hakumoosolutions.com">starward@hakumoosolutions.com</a></dd>
     <dt>Mail</dt><dd>5900 Balcones Dr Ste 100<br>Austin, TX 78731</dd>
   </dl></div>
 </div></section>

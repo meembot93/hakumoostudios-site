@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Starward</title>
+<meta name="claude:search" content="Game page for Starward, a narrated VR journey through the history of spaceflight for Meta Quest 3 and 3S by Hakumoo Studios. It shows the title menu, the three eras and their chapters from ancient stargazers to Apollo, how the game plays for families, and links to the privacy policy. Night-sky design with brass-gold lettering, constellations and the Moon.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Starward is a VR journey through the history of spaceflight for Meta Quest 3 and 3S, from a campfire 30,000 years ago to footprints on the Moon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#0a1226;--sky2:#14213f;--ink:#e9e4d6;--mute:#b7b3a6;--gold:#e2b866;--line:rgba(226,184,102,.35);--glass:rgba(24,37,70,.72)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.65 Lora,Georgia,serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;font-size:15px;position:relative;z-index:2}
+.top a{text-decoration:none;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
+.top nav{display:flex;gap:18px}
+.top a:hover{color:var(--gold)}
+.hero{position:relative;background:radial-gradient(120% 90% at 70% 100%,var(--sky2),var(--sky) 70%);overflow:hidden;padding-bottom:clamp(40px,6vw,80px)}
+.stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(20px,4vw,56px)}
+.word{font:700 clamp(34px,5.4vw,66px)/1.1 Cinzel,Georgia,serif;letter-spacing:.1em;margin:0;background:linear-gradient(180deg,#f8e2a4,#cfa257 55%,#8c6126);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.tag{font:600 clamp(20px,2.2vw,26px)/1.3 Cinzel,Georgia,serif;margin:14px 0 16px}
+.lede{color:var(--mute);margin:0 0 26px;max-width:42ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.p{background:linear-gradient(180deg,#f0cf85,#b8873d);color:#1b1206}
+.btn.s{border:1px solid var(--line);color:var(--ink)}
+.pill{font-size:14px;color:var(--mute);margin-top:14px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000}
+h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;color:var(--gold);letter-spacing:.02em}
+.sec{padding-block:clamp(40px,6vw,88px);border-top:1px solid rgba(226,184,102,.18)}
+.intro{max-width:62ch;color:var(--mute);margin:0 0 32px}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feat{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:22px}
+.feat h3{font:600 19px/1.25 Cinzel,Georgia,serif;margin:0 0 8px}
+.feat p{margin:0;color:var(--mute);font-size:16px}
+.eras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.era{border-top:2px solid var(--gold);padding-top:16px}
+.era .n{font:600 14px/1 Cinzel,Georgia,serif;color:var(--gold)}
+.era h3{font:600 22px/1.2 Cinzel,Georgia,serif;margin:8px 0 4px}
+.era .sub{font-style:italic;color:var(--mute);margin:0 0 12px;font-size:16px}
+.era ol{margin:0;padding-left:1.3em;font-size:15.5px;line-height:1.6}
+.next{margin-top:28px;color:var(--mute);font-style:italic}
+.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.moon{height:clamp(90px,14vw,180px);background:url(../img/moon.jpg) center top/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 16px 40px}
+footer a{color:var(--mute)}
+@media(max-width:860px){.hero .grid,.split{grid-template-columns:minmax(0,1fr)}.feats,.eras{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <svg class="stars" id="stars" aria-hidden="true"></svg>
+  <div class="band"><div class="wrap top"><a href="../">← Hakumoo Studios</a><nav aria-label="Starward"><a href="#eras">Eras</a><a href="privacy/">Privacy</a></nav></div></div>
+  <div class="band"><div class="wrap grid">
+    <div>
+      <h1 class="word">STARWARD</h1>
+      <p class="tag">A VR journey through the history of spaceflight</p>
+      <p class="lede">From a campfire 30,000 years ago to footprints on the Moon. Stand where the people who looked up stood, and watch humanity find its way to space.</p>
+      <div class="btns"><span class="btn p" aria-disabled="true">Coming soon to Meta Horizon Store</span><a class="btn s" href="#eras">See the eras</a></div>
+      <p class="pill">For Meta Quest 3 and 3S</p>
+    </div>
+    <figure class="shot" style="margin:0"><img src="../img/starward-title.jpg" width="1200" height="856" alt="Starward's title menu, a brass-framed star chart listing Era 1 chapters, floating above the Moon"></figure>
+  </div></div>
+</div>
+
+<section class="band sec"><div class="wrap">
+  <h2>Made for families</h2>
+  <p class="intro">Starward is a documentary game. Every chapter is narrated, with full-scale scenes you can look around.</p>
+  <div class="feats">
+    <div class="feat"><h3>Kids mode by default</h3><p>Younger players just watch and listen. Switch to adults mode for hands-on moments.</p></div>
+    <div class="feat"><h3>Seated or standing</h3><p>Play from the sofa or on your feet, with snap or smooth turning.</p></div>
+    <div class="feat"><h3>Subtitles throughout</h3><p>Every line of narration can be read as well as heard.</p></div>
+  </div>
+</div></section>
+
+<section class="band sec" id="eras"><div class="wrap">
+  <h2>Three eras, thirty-five chapters</h2>
+  <p class="intro">Pick up any chapter from the title menu, or play straight through.</p>
+  <div class="eras" id="eraList"></div>
+  <p class="next">Era 4, Living in Space, is on the way.</p>
+</div></section>
+
+<section class="band sec"><div class="wrap split">
+  <figure class="shot" style="margin:0"><img src="../img/starward-era3.jpg" width="1200" height="955" alt="Starward's title menu on Era 3, The Space Race, with the Apollo 11 landing chapter selected"></figure>
+  <div>
+    <h2>Apollo, step by step</h2>
+    <p class="intro" style="margin:0">Apollo 11 plays in eight parts, from launch morning to homecoming, and Apollo 13 in five, from "We've had a problem" to the way home.</p>
+  </div>
+</div></section>
+
+<div class="moon" aria-hidden="true"></div>
+<footer>Starward by Hakumoo Studios, the games label of Hakumoo Solutions LLC · <a href="privacy/">Privacy policy</a> · <a href="mailto:nolan@hakumoosolutions.com">nolan@hakumoosolutions.com</a></footer>
+
+<script>
+{
+  const eras=[
+    {n:'Era 1',t:'Watchers of the Sky',s:'Thirty thousand years of people looking up.',c:['Campfire, 30,000 years ago','Stonehenge at dawn','Sirius over the Nile','Babylon predicts an eclipse','Greece proves the Earth is round','Diving for the Antikythera machine','Ptolemy’s spinning sky']},
+    {n:'Era 2',t:'The Telescope and the Rocket',s:'From a Sun in the middle to a beep from space.',c:['Copernicus moves the Sun','Tycho’s new star','Kepler’s ellipses','Galileo’s telescope','Newton’s apple and cannon','The rocket dreamers','Sputnik']},
+    {n:'Era 3',t:'The Space Race',s:'From a dog in orbit to footprints on the Moon.',c:['First travellers','“Let’s go!”','The Mercury Seven','Seagull and the spacewalk','Meeting in orbit','Losses and the giant','Earthrise','Apollo 11, in eight parts','Apollo 13, in five parts','The handshake']}
+  ];
+  document.getElementById('eraList').innerHTML=eras.map(e=>`<div class="era"><span class="n">${e.n}</span><h3>${e.t}</h3><p class="sub">${e.s}</p><ol>${e.c.map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join('');
+  const svg=document.getElementById('stars');
+  let s=7;const r=()=>((s=(s*16807)%2147483647)/2147483647);
+  const draw=()=>{s=7;const w=svg.clientWidth,h=svg.clientHeight;let out='';
+    for(let i=0;i<Math.round(w*h/5000);i++){const x=r()*w,y=r()*h,z=r();out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(0.4+z*1.2).toFixed(2)}" fill="#fff" opacity="${(0.25+z*0.6).toFixed(2)}"/>`;}
+
+
+    svg.innerHTML=out;};
+  const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>

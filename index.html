@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hakumoo Studios</title>
+<meta name="claude:search" content="Home page for Hakumoo Studios, a small game studio making VR games for Meta Quest. It features its first game, Starward, a narrated journey through the history of spaceflight, with links to the game page, its privacy policy and contact details. Stone-grey ground, black type and a brick-red accent with a large screenshot of the game's title menu.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hakumoo Studios makes VR games for Meta Quest. Our first game, Starward, is a journey through the history of spaceflight.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b5651,#a39d95);--line:light-dark(#c9c4bc,#34302c);--panel:light-dark(#fff,#211e1b);--acc:light-dark(#c8371e,#e5553b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.band{padding-block:clamp(28px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+header.band{border-bottom:1px solid var(--line);padding-block:14px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;background:var(--acc);border-radius:3px;display:inline-block}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--panel);outline:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+h1{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.03em;margin:0 0 20px;font-weight:800}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:34ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.p{background:var(--acc);color:#fff}
+.btn.s{border:1.5px solid var(--ink)}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.shot{border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);background:#0b0f1c}
+.shot figcaption{font-size:13px;color:#b9c0d4;padding:10px 16px;background:#0b0f1c}
+.venture{background:var(--ink);color:var(--bg)}
+.venture .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.venture h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+.venture .tag{color:var(--acc);font-weight:700;margin:0 0 22px;font-size:18px}
+.venture p{margin:0 0 16px;max-width:60ch}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.facts b{font-weight:500;opacity:.7}
+.venture a.btn.s{border-color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.contact h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1.05;margin:0}
+.card{background:var(--panel);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.card dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px 16px}
+.card dt{color:var(--mute)}.card dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.hero .wrap,.venture .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.facts li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <a class="logo" href="./"><i></i>Hakumoo Studios</a>
+  <nav aria-label="Main"><a href="#games">Games</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>Hakumoo Studios</h1>
+    <p class="lede">We make VR games for Meta Quest from Austin, Texas. Our first game, Starward, is a journey through the history of spaceflight.</p>
+    <div class="btns"><a class="btn p" href="starward/">Meet Starward</a><a class="btn s" href="#contact">Get in touch</a></div>
+  </div>
+  <figure class="shot" style="margin:0">
+    <img src="img/starward-title.jpg" width="1200" height="856" alt="Starward's title menu: a brass-framed star chart panel listing chapters such as Campfire, 30,000 years ago and Stonehenge at dawn, floating above the Moon">
+    <figcaption>Starward, title menu on Meta Quest 3</figcaption>
+  </figure>
+</div></section>
+
+<section class="band venture" id="games"><div class="wrap">
+  <div>
+    <h2><a href="starward/" style="text-decoration:none">Starward</a></h2>
+    <p class="tag">A VR journey through the history of spaceflight.</p>
+    <p>Starward is a documentary game for Meta Quest 3 and 3S. It moves players through the people, rockets and missions that took humanity to space, era by era, with narration and full-scale scenes.</p>
+    <p>It is made for families, and a kids mode is on by default.</p>
+    <div class="btns" style="margin-top:24px"><a class="btn p" href="starward/">Game page</a><a class="btn s" href="starward/privacy/">Privacy policy</a></div>
+  </div>
+  <ul class="facts">
+    <li><b>Platform</b><span>Meta Quest 3 and 3S</span></li>
+    <li><b>Content</b><span>Three eras, 35 narrated chapters</span></li><li><b>Format</b><span>Seated or standing</span></li>
+    <li><b>Audience</b><span>Families, kids mode on by default</span></li>
+    <li><b>Status</b><span>Coming soon to the Meta Horizon Store</span></li>
+  </ul>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="card"><dl>
+    <dt>Email</dt><dd><a href="mailto:nolan@hakumoosolutions.com">nolan@hakumoosolutions.com</a></dd>
+    <dt>Mail</dt><dd>5900 Balcones Dr Ste 100<br>Austin, TX 78731</dd>
+  </dl></div>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>Hakumoo Studios is the games label of Hakumoo Solutions LLC. © 2026</span><span><a href="starward/privacy/">Starward privacy policy</a> · <a href="https://www.hakumoosolutions.com">hakumoosolutions.com</a></span></div></footer>
+</body>
+</html>

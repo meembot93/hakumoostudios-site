@@ -2,47 +2,50 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Starward</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Hakumoo Studios">
-<meta property="og:title" content="Starward, a VR journey through the history of spaceflight">
-<meta property="og:description" content="Starward is a VR journey through the history of spaceflight for Meta Quest 3 and 3S, from a campfire 30,000 years ago to the Apollo–Soyuz handshake in orbit.">
-<meta property="og:url" content="https://hakumoostudios.com/starward/">
-<meta property="og:image" content="https://hakumoostudios.com/img/og-starward.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<title>Starward — A VR Journey Through the History of Spaceflight</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Starward is a VR journey through the history of spaceflight for Meta Quest 3 and 3S, from a campfire 30,000 years ago to the Apollo–Soyuz handshake in orbit.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Starward — A VR Journey Through the History of Spaceflight">
+<meta property="og:description" content="A full-scale VR documentary for Meta Quest 3 and 3S narrated by Astra. Built for families with hands-free Kids mode and interactive Adults mode.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hakumoostudios.com/starward/">
+<meta property="og:image" content="https://hakumoostudios.com/img/shots/docking.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--sky:#0a1226;--sky2:#14213f;--ink:#e9e4d6;--mute:#b7b3a6;--gold:#e2b866;--gold2:#a77a35;--line:rgba(226,184,102,.35);--glass:rgba(24,37,70,.72)}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.65 Lora,Georgia,serif;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
-a{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--gold)}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px;font-size:15px;position:relative;z-index:2}
-.top a{text-decoration:none;color:var(--mute);min-height:44px;display:inline-flex;align-items:center}
-.top nav{display:flex;gap:18px}
+.top a{text-decoration:none;color:var(--mute);min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.top .back img{width:24px;height:24px;opacity:.92}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
 .top a:hover{color:var(--gold)}
 .hero{position:relative;background:radial-gradient(120% 90% at 70% 100%,var(--sky2),var(--sky) 70%);overflow:hidden;padding-bottom:clamp(40px,6vw,80px)}
 .stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(20px,4vw,56px)}
-.word{font:700 clamp(34px,5.4vw,66px)/1.1 Cinzel,Georgia,serif;letter-spacing:.1em;margin:0;background:linear-gradient(180deg,#f8e2a4,#cfa257 55%,#8c6126);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;margin:0 0 18px;font:600 12px/1.2 Cinzel,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);background:rgba(226,184,102,.08);border-radius:2px}
+.badge::before{content:"\2726";font-size:11px}
+.word{font:700 clamp(32px,5.4vw,66px)/1.1 Cinzel,Georgia,serif;letter-spacing:.1em;margin:0;background:linear-gradient(180deg,#f8e2a4,#cfa257 55%,#8c6126);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
 .tag{font:600 clamp(20px,2.2vw,26px)/1.3 Cinzel,Georgia,serif;margin:14px 0 16px}
 .lede{color:var(--mute);margin:0 0 26px;max-width:42ch}
-.btns{display:flex;gap:16px;flex-wrap:wrap}
-.eyebrow{display:flex;align-items:center;gap:12px;font:600 13px/1.3 Cinzel,Georgia,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
-.eyebrow::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,var(--gold),transparent)}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;text-decoration:none;font:600 14px/1.2 Cinzel,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--gold2);box-shadow:inset 0 0 0 3px var(--sky),inset 0 0 0 4px rgba(226,184,102,.45);position:relative}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;text-decoration:none;font:600 14px/1.25 Cinzel,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--gold2);box-shadow:inset 0 0 0 3px var(--sky),inset 0 0 0 4px rgba(226,184,102,.45);position:relative;transition:background .2s,transform .15s}
+.btn:hover{transform:translateY(-1px)}
 .btn::before,.btn::after{content:"";position:absolute;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);top:calc(50% - 4px);background:var(--sky)}
 .btn::before{left:-4px}.btn::after{right:-4px}
 .btn.p{background:linear-gradient(180deg,#f0cf85,#b8873d);color:#1b1206;box-shadow:inset 0 0 0 3px #e7c47c,inset 0 0 0 4px rgba(27,18,6,.35)}
+.btn.p:hover{background:linear-gradient(180deg,#f6db9b,#c6954a)}
 .btn.s{color:var(--gold)}
 .btn.s:hover{background:rgba(226,184,102,.08)}
+.pill{font-size:14px;color:var(--mute);margin-top:16px}
 .shot{border-radius:2px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000}
 h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;color:var(--gold);letter-spacing:.02em}
 .sec{padding-block:clamp(40px,6vw,88px);border-top:1px solid rgba(226,184,102,.18)}
@@ -51,43 +54,49 @@ h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;colo
 .feat{background:var(--glass);border:1px solid var(--line);box-shadow:inset 0 0 0 4px var(--sky),inset 0 0 0 5px rgba(226,184,102,.2);padding:26px}
 .feat h3{font:600 19px/1.25 Cinzel,Georgia,serif;margin:0 0 8px}
 .feat p{margin:0;color:var(--mute);font-size:16px}
-.eras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.eras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:c}
 .era{border-top:2px solid var(--gold);padding-top:16px}
 .era .n{font:600 14px/1 Cinzel,Georgia,serif;color:var(--gold)}
 .era h3{font:600 22px/1.2 Cinzel,Georgia,serif;margin:8px 0 4px}
-.era .sub{font-style:italic;color:var(--mute);margin:0 0 12px;font-size:16px}
-.era ol{margin:0;padding:0;list-style:none;font-size:15.5px;line-height:1.35;}
-.era li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:5px 0}
+.era .sub{font-style:italic;color:var(--mute);margin:0 0 14px;font-size:16px}
+.era ol{margin:0;padding:0;list-style:none;font-size:15.5px;line-height:1.35}
+.era li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:5px 0;counter-increment:c}
 .era li img{width:40px;height:40px}
-.era li span b{font-weight:400;color:var(--gold2)}
+.era li span::before{content:counter(c) ". ";color:var(--gold2)}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0;padding:0;list-style:none}
 .facts li{padding:18px 20px 18px 0}
 .facts b{display:block;font:600 12.5px/1.2 Cinzel,Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
-.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.gallery figure{margin:0;grid-column:span 2}
-.gallery figure.wide{grid-column:span 3}
-.gallery a{display:block}.gallery a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gallery figure{margin:0}
+.gallery button{all:unset;display:block;width:100%;cursor:zoom-in}
+.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.gallery button:hover img{border-color:var(--gold)}
 .gallery figcaption{font-size:14.5px;color:var(--mute);padding-top:8px}
+dialog.lightbox{background:transparent;border:none;padding:16px;max-width:min(94vw,1280px);color:var(--ink)}
+dialog.lightbox::backdrop{background:rgba(5,9,20,.88);backdrop-filter:blur(6px)}
+dialog.lightbox img{width:100%;height:auto;border:1px solid var(--line);box-shadow:0 30px 90px #000}
+dialog.lightbox .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px;font-size:15px;color:var(--mute)}
+dialog.lightbox .lb-close{background:var(--glass);color:var(--gold);border:1px solid var(--line);padding:6px 14px;font:600 12.5px/1 Cinzel,Georgia,serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
 .moon{height:clamp(90px,14vw,180px);background:url(../img/moon.jpg) center top/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent)}
 footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 16px 40px}
 footer a{color:var(--mute)}
-@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}.feats,.eras{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:minmax(0,1fr)}.gallery figure,.gallery figure.wide{grid-column:auto}}
+@media(max-width:860px){.hero .grid,.feats,.eras,.gallery{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <div class="hero">
   <svg class="stars" id="stars" aria-hidden="true"></svg>
-  <div class="band"><div class="wrap top"><a href="../">← Hakumoo Studios</a><nav aria-label="Starward"><a href="#eras">Eras</a><a href="#scenes">Scenes</a><a href="privacy/">Privacy</a></nav></div></div>
+  <div class="band"><div class="wrap top"><a class="back" href="../"><img src="../img/logo-crescent-calf.svg" width="24" height="24" alt="">← Hakumoo Studios</a><nav aria-label="Starward"><a href="#eras">Eras</a><a href="#scenes">Scenes</a><a href="privacy/">Privacy</a></nav></div></div>
   <div class="band"><div class="wrap grid">
     <div>
-      <p class="eyebrow">Coming soon · Meta Quest 3 &amp; 3S</p>
+      <p class="badge">Coming soon to Meta Horizon Store</p>
       <h1 class="word">STARWARD</h1>
       <p class="tag">A VR journey through the history of spaceflight</p>
-      <p class="lede">From a campfire 30,000 years ago to a handshake in orbit. Astra, a glowing star, guides you through history as every moment plays out around you.</p>
-      <div class="btns"><a class="btn p" href="#eras">See the eras</a><a class="btn s" href="#scenes">See the scenes</a></div>
+      <p class="lede">From a campfire 30,000 years ago to a handshake in orbit. Astra, a glowing star, guides you through history as every moment plays out at full scale around you.</p>
+      <div class="btns"><a class="btn p" href="#eras">See the eras</a><a class="btn s" href="#scenes">View scenes</a></div>
+      <p class="pill">Narrated by Astra · For Meta Quest 3 and 3S</p>
     </div>
-    <figure class="shot" style="margin:0"><a href="../img/shots/docking-full.jpg"><img src="../img/shots/docking.jpg" width="1440" height="810" alt="Inside Starward: Apollo and Soyuz about to dock high above the curved Earth, with Astra, a glowing star, between them and the player's gloved hands reaching out"></a></figure>
+    <figure class="shot" style="margin:0"><img src="../img/shots/docking.jpg" width="1440" height="810" alt="Apollo and Soyuz spacecraft about to dock high above Earth in Starward, with Astra glowing between them and the player's gloved hands in view"></figure>
   </div></div>
 </div>
 
@@ -100,8 +109,7 @@ footer a{color:var(--mute)}
     <div class="feat"><h3>Sit in the cabins</h3><p>Take your seat in Vostok, Mercury, Gemini and Apollo, and in the lunar module Aquarius.</p></div>
     <div class="feat"><h3>Stand on the Moon</h3><p>Follow Apollo 11 from launch morning to the moonwalk, then home again.</p></div>
     <div class="feat"><h3>A real night sky</h3><p>Every night scene has the real stars and Milky Way for its date and place. Point at a star to see its name and constellation.</p></div>
-    <div class="feat"><h3>Kids and Adults modes</h3><p>Kids mode plays itself, hands-free. Adults mode adds short hands-on moments: grab things, aim a camera, fly the lunar lander.</p></div>
-    
+    <div class="feat"><h3>Kids &amp; Adults modes</h3><p>Kids mode plays hands-free by default so anyone can sit back and watch. Adults mode adds hands-on moments: grab artifacts, aim cameras and fly the lunar lander.</p></div>
   </div>
   <ul class="facts" style="margin-top:40px">
     <li><b>Headset</b>Meta Quest 3 and 3S</li>
@@ -115,49 +123,69 @@ footer a{color:var(--mute)}
   <h2>Three eras, twenty-four chapters</h2>
   <p class="intro">35 episodes in all, with Apollo 11 told in eight parts and Apollo 13 in five. Pick up any chapter from the title menu, or play straight through.</p>
   <div class="eras">
-    <div class="era"><span class="n">Era 1</span><h3>Watchers of the Sky</h3><p class="sub">Thirty thousand years of people looking up.</p><ol start="1">
-        <li><img src="../img/icons/ch01.png" width="40" height="40" alt="" loading="lazy"><span><b>1.</b> Campfire, 30,000 years ago</span></li>
-        <li><img src="../img/icons/ch02.png" width="40" height="40" alt="" loading="lazy"><span><b>2.</b> Stonehenge at dawn</span></li>
-        <li><img src="../img/icons/ch03.png" width="40" height="40" alt="" loading="lazy"><span><b>3.</b> Sirius over the Nile</span></li>
-        <li><img src="../img/icons/ch04.png" width="40" height="40" alt="" loading="lazy"><span><b>4.</b> Babylon predicts an eclipse</span></li>
-        <li><img src="../img/icons/ch05.png" width="40" height="40" alt="" loading="lazy"><span><b>5.</b> Greece proves the Earth is round</span></li>
-        <li><img src="../img/icons/ch06.png" width="40" height="40" alt="" loading="lazy"><span><b>6.</b> Diving for the Antikythera machine</span></li>
-        <li><img src="../img/icons/ch07.png" width="40" height="40" alt="" loading="lazy"><span><b>7.</b> Ptolemy’s spinning sky</span></li>
-      </ol></div>
-    <div class="era"><span class="n">Era 2</span><h3>The Telescope and the Rocket</h3><p class="sub">From a Sun in the middle to a beep from space.</p><ol start="8">
-        <li><img src="../img/icons/ch08.png" width="40" height="40" alt="" loading="lazy"><span><b>8.</b> Copernicus moves the Sun</span></li>
-        <li><img src="../img/icons/ch09.png" width="40" height="40" alt="" loading="lazy"><span><b>9.</b> Tycho’s new star</span></li>
-        <li><img src="../img/icons/ch10.png" width="40" height="40" alt="" loading="lazy"><span><b>10.</b> Kepler’s ellipses</span></li>
-        <li><img src="../img/icons/ch11.png" width="40" height="40" alt="" loading="lazy"><span><b>11.</b> Galileo’s telescope</span></li>
-        <li><img src="../img/icons/ch12.png" width="40" height="40" alt="" loading="lazy"><span><b>12.</b> Newton’s apple and cannon</span></li>
-        <li><img src="../img/icons/ch13.png" width="40" height="40" alt="" loading="lazy"><span><b>13.</b> The rocket dreamers</span></li>
-        <li><img src="../img/icons/ch14.png" width="40" height="40" alt="" loading="lazy"><span><b>14.</b> Sputnik</span></li>
-      </ol></div>
-    <div class="era"><span class="n">Era 3</span><h3>The Space Race</h3><p class="sub">From a dog in orbit to footprints on the Moon.</p><ol start="15">
-        <li><img src="../img/icons/ch15.png" width="40" height="40" alt="" loading="lazy"><span><b>15.</b> First travellers</span></li>
-        <li><img src="../img/icons/ch16.png" width="40" height="40" alt="" loading="lazy"><span><b>16.</b> “Let’s go!”</span></li>
-        <li><img src="../img/icons/ch17.png" width="40" height="40" alt="" loading="lazy"><span><b>17.</b> The Mercury Seven</span></li>
-        <li><img src="../img/icons/ch18.png" width="40" height="40" alt="" loading="lazy"><span><b>18.</b> Seagull and the spacewalk</span></li>
-        <li><img src="../img/icons/ch19.png" width="40" height="40" alt="" loading="lazy"><span><b>19.</b> Meeting in orbit</span></li>
-        <li><img src="../img/icons/ch20.png" width="40" height="40" alt="" loading="lazy"><span><b>20.</b> Losses and the giant</span></li>
-        <li><img src="../img/icons/ch21.png" width="40" height="40" alt="" loading="lazy"><span><b>21.</b> Earthrise</span></li>
-        <li><img src="../img/icons/ch22.png" width="40" height="40" alt="" loading="lazy"><span><b>22.</b> Apollo 11, in eight parts</span></li>
-        <li><img src="../img/icons/ch30.png" width="40" height="40" alt="" loading="lazy"><span><b>23.</b> Apollo 13, in five parts</span></li>
-        <li><img src="../img/icons/ch35.png" width="40" height="40" alt="" loading="lazy"><span><b>24.</b> The handshake</span></li>
-      </ol></div>
+    <div class="era">
+      <span class="n">Era 1</span>
+      <h3>Watchers of the Sky</h3>
+      <p class="sub">Thirty thousand years of people looking up.</p>
+      <ol>
+        <li><img src="../img/icons/ch01.png" width="40" height="40" alt="" loading="lazy"><span>Campfire, 30,000 years ago</span></li>
+        <li><img src="../img/icons/ch02.png" width="40" height="40" alt="" loading="lazy"><span>Stonehenge at dawn</span></li>
+        <li><img src="../img/icons/ch03.png" width="40" height="40" alt="" loading="lazy"><span>Sirius over the Nile</span></li>
+        <li><img src="../img/icons/ch04.png" width="40" height="40" alt="" loading="lazy"><span>Babylon predicts an eclipse</span></li>
+        <li><img src="../img/icons/ch05.png" width="40" height="40" alt="" loading="lazy"><span>Greece proves the Earth is round</span></li>
+        <li><img src="../img/icons/ch06.png" width="40" height="40" alt="" loading="lazy"><span>Diving for the Antikythera machine</span></li>
+        <li><img src="../img/icons/ch07.png" width="40" height="40" alt="" loading="lazy"><span>Ptolemy’s spinning sky</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <span class="n">Era 2</span>
+      <h3>The Telescope and the Rocket</h3>
+      <p class="sub">From a Sun in the middle to a beep from space.</p>
+      <ol>
+        <li><img src="../img/icons/ch08.png" width="40" height="40" alt="" loading="lazy"><span>Copernicus moves the Sun</span></li>
+        <li><img src="../img/icons/ch09.png" width="40" height="40" alt="" loading="lazy"><span>Tycho’s new star</span></li>
+        <li><img src="../img/icons/ch10.png" width="40" height="40" alt="" loading="lazy"><span>Kepler’s ellipses</span></li>
+        <li><img src="../img/icons/ch11.png" width="40" height="40" alt="" loading="lazy"><span>Galileo’s telescope</span></li>
+        <li><img src="../img/icons/ch12.png" width="40" height="40" alt="" loading="lazy"><span>Newton’s apple and cannon</span></li>
+        <li><img src="../img/icons/ch13.png" width="40" height="40" alt="" loading="lazy"><span>The rocket dreamers</span></li>
+        <li><img src="../img/icons/ch14.png" width="40" height="40" alt="" loading="lazy"><span>Sputnik</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <span class="n">Era 3</span>
+      <h3>The Space Race</h3>
+      <p class="sub">From a dog in orbit to footprints on the Moon.</p>
+      <ol>
+        <li><img src="../img/icons/ch15.png" width="40" height="40" alt="" loading="lazy"><span>First travellers</span></li>
+        <li><img src="../img/icons/ch16.png" width="40" height="40" alt="" loading="lazy"><span>“Let’s go!”</span></li>
+        <li><img src="../img/icons/ch17.png" width="40" height="40" alt="" loading="lazy"><span>The Mercury Seven</span></li>
+        <li><img src="../img/icons/ch18.png" width="40" height="40" alt="" loading="lazy"><span>Seagull and the spacewalk</span></li>
+        <li><img src="../img/icons/ch19.png" width="40" height="40" alt="" loading="lazy"><span>Meeting in orbit</span></li>
+        <li><img src="../img/icons/ch20.png" width="40" height="40" alt="" loading="lazy"><span>Losses and the giant</span></li>
+        <li><img src="../img/icons/ch21.png" width="40" height="40" alt="" loading="lazy"><span>Earthrise</span></li>
+        <li><img src="../img/icons/ch22.png" width="40" height="40" alt="" loading="lazy"><span>Apollo 11, in eight parts</span></li>
+        <li><img src="../img/icons/ch30.png" width="40" height="40" alt="" loading="lazy"><span>Apollo 13, in five parts</span></li>
+        <li><img src="../img/icons/ch35.png" width="40" height="40" alt="" loading="lazy"><span>The handshake</span></li>
+      </ol>
+    </div>
   </div>
 </div></section>
 
 <section class="band sec" id="scenes"><div class="wrap">
   <h2>Scenes from the journey</h2>
-  <p class="intro">Captured on Meta Quest 3. Select a picture to see it full size.</p>
+  <p class="intro">Captured directly on Meta Quest 3. Click any frame to view full size.</p>
   <div class="gallery">
-    <figure class="wide"><a href="../img/shots/garden-full.jpg"><img src="../img/shots/garden.jpg" width="1440" height="810" loading="lazy" alt="The finale: a night garden under the Milky Way where astronauts, cosmonauts and rocket pioneers gather, with Astra floating above"></a><figcaption>The finale garden, with everyone who got us there.</figcaption></figure>
-    <figure class="wide"><a href="../img/shots/sputnik-full.jpg"><img src="../img/shots/sputnik.jpg" width="1440" height="810" loading="lazy" alt="Rocket pioneers gathered at night under the stars, labelled Newton, Goddard, Tsiolkovsky and Wernher von Braun, with Astra glowing beside them"></a><figcaption>The rocket dreamers under the night sky, with Astra.</figcaption></figure>
-    <figure class="wide"><a href="../img/shots/rice-full.jpg"><img src="../img/shots/rice.jpg" width="1440" height="810" loading="lazy" alt="Rice Stadium in 1962, packed with a crowd, the president's stage on the field"></a><figcaption>Rice Stadium, 1962: "We choose to go to the Moon."</figcaption></figure>
-    <figure class="wide"><a href="../img/shots/kepler-full.jpg"><img src="../img/shots/kepler.jpg" width="1440" height="810" loading="lazy" alt="An astronomer in a ruffled collar at a candlelit table by an arched window looking out over Prague at night, Astra glowing in the window"></a><figcaption>Kepler and Tycho by candlelight in Prague.</figcaption></figure>
+    <figure><button type="button" data-full="../img/shots/kepler.jpg" data-cap="Kepler and Tycho by candlelight in Prague."><img src="../img/shots/kepler.jpg" width="1440" height="810" loading="lazy" alt="An astronomer in a ruffled collar at a candlelit table by an arched window looking out over Prague at night, Astra glowing in the window"></button><figcaption>Kepler and Tycho by candlelight in Prague.</figcaption></figure>
+    <figure><button type="button" data-full="../img/shots/rice.jpg" data-cap="Rice Stadium, 1962: &quot;We choose to go to the Moon.&quot;"><img src="../img/shots/rice.jpg" width="1440" height="810" loading="lazy" alt="Rice Stadium in 1962, packed with a crowd, the president's stage on the field"></button><figcaption>Rice Stadium, 1962: "We choose to go to the Moon."</figcaption></figure>
+    <figure><button type="button" data-full="../img/shots/docking.jpg" data-cap="Apollo and Soyuz dock above the Earth, 1975."><img src="../img/shots/docking.jpg" width="1440" height="810" loading="lazy" alt="Apollo and Soyuz spacecraft about to dock high above the Earth, with Astra between them and the player's gloved hands in view"></button><figcaption>Apollo and Soyuz dock above the Earth, 1975.</figcaption></figure>
+    <figure><button type="button" data-full="../img/shots/garden.jpg" data-cap="The finale garden, with everyone who got us there."><img src="../img/shots/garden.jpg" width="1440" height="810" loading="lazy" alt="The finale: a night garden under the Milky Way where astronauts, cosmonauts and rocket pioneers gather, with Astra floating above"></button><figcaption>The finale garden, with everyone who got us there.</figcaption></figure>
   </div>
 </div></section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Full-size screenshot">
+  <img id="lbImg" src="" alt="">
+  <div class="lb-bar"><span id="lbCap"></span><button type="button" class="lb-close" id="lbClose">Close</button></div>
+</dialog>
 
 <div class="moon" aria-hidden="true"></div>
 <footer>Starward by Hakumoo Studios, the games label of Hakumoo Solutions LLC · <a href="privacy/">Privacy policy</a> · <a href="mailto:starward@hakumoosolutions.com">starward@hakumoosolutions.com</a></footer>
@@ -166,12 +194,21 @@ footer a{color:var(--mute)}
 {
   const svg=document.getElementById('stars');
   let s=7;const r=()=>((s=(s*16807)%2147483647)/2147483647);
-  const draw=()=>{s=7;const w=svg.clientWidth,h=svg.clientHeight;let out='';
+  const draw=()=>{
+    s=7;const w=svg.clientWidth,h=svg.clientHeight;let out='';
     for(let i=0;i<Math.round(w*h/5000);i++){const x=r()*w,y=r()*h,z=r();out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(0.4+z*1.2).toFixed(2)}" fill="#fff" opacity="${(0.25+z*0.6).toFixed(2)}"/>`;}
-
-
-    svg.innerHTML=out;};
+    const cons=[[[.05,.22],[.11,.15],[.17,.24],[.14,.36],[.21,.41]],[[.84,.12],[.90,.19],[.95,.14],[.92,.29]]];
+    for(const c of cons){const p=c.map(([a,b])=>[a*w,b*h]);out+=`<polyline points="${p.map(q=>q.join(',')).join(' ')}" fill="none" stroke="#e2b866" stroke-opacity=".28" stroke-width="1"/>`;for(const [x,y] of p)out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2" fill="#f6dd98" opacity=".85"/>`;}
+    svg.innerHTML=out;
+  };
   const ro=new ResizeObserver(draw);ro.observe(svg);
+
+  const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+  document.querySelectorAll('.gallery button').forEach(btn=>btn.addEventListener('click',()=>{
+    lbImg.src=btn.dataset.full;lbImg.alt=btn.querySelector('img').alt;lbCap.textContent=btn.dataset.cap;lb.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
 }
 </script>
 </body>

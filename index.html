@@ -2,111 +2,410 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Hakumoo Studios</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Hakumoo Studios">
-<meta property="og:title" content="Hakumoo Studios">
-<meta property="og:description" content="Hakumoo Studios makes VR games for Meta Quest. Our first game, Starward, is a journey through the history of spaceflight.">
-<meta property="og:url" content="https://hakumoostudios.com/">
-<meta property="og:image" content="https://hakumoostudios.com/img/og-starward.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/favicon-studio.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Hakumoo Studios makes VR games for Meta Quest. Our first game, Starward, is a journey through the history of spaceflight.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<title>Hakumoo Studios — Handcrafted VR Worlds for Meta Quest</title>
+<meta name="description" content="Hakumoo Studios is an Austin, Texas game studio building handcrafted, family-friendly VR experiences for Meta Quest 3 and 3S — starting with Starward.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Hakumoo Studios — Handcrafted VR Worlds for Meta Quest">
+<meta property="og:description" content="An Austin, Texas VR studio making full-scale, family-friendly stories for Meta Quest 3 and 3S. Meet our first title, Starward.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hakumoostudios.com/">
+<meta property="og:image" content="https://hakumoostudios.com/img/shots/docking.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b5651,#a39d95);--line:light-dark(#c9c4bc,#34302c);--panel:light-dark(#fff,#211e1b);--acc:light-dark(#c8371e,#e5553b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  color-scheme:dark;
+  --bg:#0d111a;
+  --bg2:#131927;
+  --surface:#161d2d;
+  --surface-hi:#1c2539;
+  --ink:#f5f1e8;
+  --mute:#a6aebf;
+  --gold:#e6b55c;
+  --gold-hi:#f2cb80;
+  --gold-dim:rgba(230,181,92,.22);
+  --line:rgba(245,241,232,.11);
+  --line-gold:rgba(230,181,92,.32);
+}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:17px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.band{padding-block:clamp(28px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
-header.band{border-bottom:1px solid var(--line);padding-block:14px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{width:14px;height:14px;background:var(--acc);display:inline-block}
-nav{display:flex;gap:22px;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center;background:linear-gradient(var(--acc),var(--acc)) 0 calc(100% - 10px)/0 2px no-repeat;transition:background-size .2s}
-nav a:hover,nav a:focus-visible{background-size:100% 2px;outline:none}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
-h1{font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.03em;margin:0 0 20px;font-weight:800}
-.lede{font-size:clamp(18px,1.6vw,21px);color:var(--mute);max-width:34ch;margin:0 0 28px}
-.btns{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:.55em;min-height:48px;font-weight:700;text-decoration:none;font-size:17px;letter-spacing:-.005em;border-bottom:2px solid currentColor;padding:12px 0 6px}
-.btn::after{content:"\2192";transition:transform .2s}
-.btn:hover::after{transform:translateX(5px)}
-.btn.p{color:var(--acc)}
-.btn.s{color:inherit;border-bottom-color:var(--line)}
-.btn.s:hover{border-bottom-color:currentColor}
-.btn:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
-.shot{border-radius:2px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);background:#0b0f1c}
-.shot figcaption{font-size:13px;color:#b9c0d4;padding:10px 16px;background:#0b0f1c}
-.venture{background:var(--ink);color:var(--bg)}
-.venture .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
-.venture h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
-.venture .tag{color:var(--acc);font-weight:700;margin:0 0 22px;font-size:18px}
-.venture p{margin:0 0 16px;max-width:60ch}
-.facts{list-style:none;margin:0;padding:0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
-.facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
-.facts b{font-weight:500;opacity:.7}
-.venture .btn.s{border-bottom-color:color-mix(in srgb,var(--bg) 35%,transparent)}.venture .btn.s:hover{border-bottom-color:var(--bg)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
-.contact h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1.05;margin:0}
-.card{border-top:2px solid var(--ink);padding:clamp(18px,2.5vw,26px) 0 0}
-.card dl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px 16px}
-.card dt{color:var(--mute)}.card dd{margin:0;overflow-wrap:anywhere}
-footer{border-top:1px solid var(--line);padding-block:24px;font-size:14px;color:var(--mute)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:820px){.hero .wrap,.venture .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.facts li{grid-template-columns:minmax(0,1fr);gap:2px}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+
+.band{padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+.wrap{max-width:1200px;margin-inline:auto}
+
+/* Header */
+header.band{
+  position:sticky;top:0;z-index:20;
+  background:rgba(13,17,26,.84);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+header .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding-block:12px;flex-wrap:wrap;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:12px;
+  text-decoration:none;
+}
+.brand img{width:40px;height:40px;flex-shrink:0}
+.brand-text{
+  display:flex;flex-direction:column;line-height:1.05;
+  font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+.brand-name{font-weight:800;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.brand-sub{font-weight:600;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+
+nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+nav a{
+  text-decoration:none;font-size:15px;font-weight:500;color:var(--mute);
+  min-height:44px;display:inline-flex;align-items:center;
+  transition:color .2s;
+}
+nav a:hover{color:var(--ink)}
+nav a.nav-pill{
+  min-height:38px;padding:0 16px;border-radius:2px;
+  border:1px solid var(--line-gold);color:var(--gold);font-weight:600;
+  background:rgba(230,181,92,.06);
+  transition:background .2s,border-color .2s,color .2s;
+}
+nav a.nav-pill:hover{background:rgba(230,181,92,.16);border-color:var(--gold);color:var(--gold-hi)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding-block:clamp(48px,7vw,96px);
+  background:
+    radial-gradient(60% 70% at 78% 35%,rgba(37,59,106,.45),transparent 70%),
+    radial-gradient(45% 55% at 18% 15%,rgba(230,181,92,.09),transparent 65%),
+    var(--bg);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:minmax(0,5.2fr) minmax(0,6.8fr);
+  gap:clamp(28px,5vw,64px);align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  padding:7px 14px;border-radius:2px;
+  border:1px solid var(--line-gold);background:rgba(230,181,92,.07);
+  margin:0 0 22px;
+}
+.eyebrow::before{
+  content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);
+  box-shadow:0 0 8px var(--gold);
+}
+h1{
+  font:800 clamp(38px,5.2vw,64px)/1.05 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:-.025em;margin:0 0 20px;color:var(--ink);
+}
+.lede{
+  font-size:clamp(17px,1.4vw,19px);line-height:1.65;color:var(--mute);
+  max-width:44ch;margin:0 0 32px;
+}
+.actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:12px 24px;border-radius:2px;
+  font:600 15.5px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;
+  text-decoration:none;transition:transform .15s,background .2s,border-color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{
+  background:linear-gradient(180deg,#f0c979,#d5a044);
+  color:#151006;box-shadow:0 10px 28px -10px rgba(230,181,92,.55);
+}
+.btn.primary:hover{background:linear-gradient(180deg,#f6d690,#dfb058)}
+.btn.ghost{
+  border:1px solid var(--line);color:var(--ink);background:rgba(245,241,232,.03);
+}
+.btn.ghost:hover{border-color:rgba(245,241,232,.3);background:rgba(245,241,232,.07)}
+
+.hero-frame{
+  margin:0;border-radius:2px;overflow:hidden;
+  border:1px solid var(--line-gold);
+  background:var(--surface);
+  box-shadow:0 32px 80px -24px rgba(0,0,0,.75),0 0 0 6px rgba(230,181,92,.06);
+}
+.hero-frame img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hero-frame figcaption{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  padding:12px 18px;font-size:13.5px;color:var(--mute);
+  background:rgba(13,17,26,.92);border-top:1px solid var(--line);
+}
+.hero-frame figcaption strong{color:var(--ink);font-weight:600}
+
+/* Sections */
+.sec{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.sec-label{
+  font:700 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  margin:0 0 12px;
+}
+h2{
+  font:800 clamp(28px,3.6vw,42px)/1.12 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0 0 14px;color:var(--ink);
+}
+.sec-intro{color:var(--mute);max-width:58ch;margin:0 0 36px}
+
+/* Featured Game Showcase */
+.showcase{
+  background:linear-gradient(180deg,rgba(24,33,54,.9),rgba(17,22,35,.95));
+  border:1px solid var(--line-gold);
+  border-radius:2px;overflow:hidden;
+  box-shadow:0 28px 70px -28px rgba(0,0,0,.75);
+}
+.shot-strip{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:2px;background:var(--bg);border-bottom:1px solid var(--line);
+}
+.shot-strip img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.showcase-body{
+  display:grid;grid-template-columns:minmax(0,6.5fr) minmax(0,5.5fr);
+  gap:clamp(28px,4vw,56px);align-items:start;
+  padding:clamp(24px,4vw,44px);
+}
+.status-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font:600 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);background:rgba(230,181,92,.1);
+  border:1px solid var(--line-gold);padding:7px 12px;border-radius:2px;
+  margin-bottom:16px;
+}
+.game-title{
+  font:700 clamp(32px,4vw,48px)/1.05 "Cinzel",Georgia,serif;
+  letter-spacing:.08em;margin:0 0 10px;
+  background:linear-gradient(180deg,#f8e2a4,#cfa257 60%,#9d7030);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.game-sub{font-size:18px;color:var(--ink);font-weight:500;margin:0 0 14px}
+.game-desc{color:var(--mute);margin:0 0 26px;max-width:52ch}
+
+.specs{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;margin:0;padding:0;list-style:none;
+}
+.specs li{
+  background:rgba(13,17,26,.65);border:1px solid var(--line);
+  border-radius:2px;padding:16px 18px;
+}
+.specs b{
+  display:block;font:700 11.5px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;
+}
+.specs span{font-size:15px;color:var(--ink);line-height:1.45;display:block}
+
+/* Studio Pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pillar{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:2px;padding:28px;
+}
+.pillar-icon{
+  width:42px;height:42px;border-radius:2px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(230,181,92,.1);border:1px solid var(--line-gold);
+  color:var(--gold);margin-bottom:18px;
+}
+.pillar h3{
+  font:700 19px/1.25 "Plus Jakarta Sans",system-ui,sans-serif;
+  margin:0 0 10px;color:var(--ink);
+}
+.pillar p{margin:0;color:var(--mute);font-size:15.5px;line-height:1.6}
+
+/* Contact Band */
+.contact-card{
+  background:linear-gradient(135deg,rgba(24,33,54,.9),rgba(18,24,38,.9));
+  border:1px solid var(--line);border-radius:2px;
+  padding:clamp(28px,4.5vw,48px);
+  display:flex;justify-content:space-between;align-items:center;
+  gap:28px;flex-wrap:wrap;
+}
+.contact-card h2{margin:0 0 8px}
+.contact-card p{margin:0;color:var(--mute);max-width:52ch}
+.contact-meta{
+  display:flex;flex-direction:column;align-items:flex-end;gap:10px;
+}
+.contact-note{font-size:13.5px;color:var(--mute)}
+
+/* Footer */
+footer.band{
+  border-top:1px solid var(--line);
+  padding-block:32px;font-size:14px;color:var(--mute);
+  background:#0a0d14;
+}
+footer .wrap{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:20px;flex-wrap:wrap;
+}
+.foot-left{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.foot-left img{width:28px;height:28px;opacity:.9}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.foot-links a{text-decoration:none;color:var(--mute);transition:color .2s}
+.foot-links a:hover{color:var(--gold)}
+
+@media(max-width:900px){
+  .hero .wrap,.showcase-body,.pillars{grid-template-columns:minmax(0,1fr)}
+  .shot-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .contact-meta{align-items:flex-start}
+}
+@media(max-width:560px){
+  .shot-strip{grid-template-columns:minmax(0,1fr)}
+  .specs{grid-template-columns:minmax(0,1fr)}
+  nav{gap:14px}
+}
 </style>
 </head>
 <body>
-<header class="band"><div class="wrap">
-  <a class="logo" href="./"><i></i>Hakumoo Studios</a>
-  <nav aria-label="Main"><a href="#games">Games</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<section class="band hero"><div class="wrap">
-  <div>
-    <h1>Hakumoo Studios</h1>
-    <p class="lede">We make VR games for Meta Quest from Austin, Texas. Our first game, Starward, is a journey through the history of spaceflight.</p>
-    <div class="btns"><a class="btn p" href="starward/">Meet Starward</a><a class="btn s" href="#contact">Get in touch</a></div>
+<header class="band">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="img/logo-crescent-calf.svg" width="40" height="40" alt="">
+      <span class="brand-text">
+        <span class="brand-name">Hakumoo</span>
+        <span class="brand-sub">Studios</span>
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-pill" href="starward/">Starward →</a>
+    </nav>
   </div>
-  <figure class="shot" style="margin:0">
-    <img src="img/shots/docking.jpg" width="1440" height="810" alt="Inside Starward: Apollo and Soyuz about to dock high above the curved Earth, with Astra, a glowing star, between them">
-    <figcaption>Starward on Meta Quest 3: Apollo and Soyuz meet above the Earth</figcaption>
-  </figure>
-</div></section>
+</header>
 
-<section class="band venture" id="games"><div class="wrap">
-  <div>
-    <h2><a href="starward/" style="text-decoration:none">Starward</a></h2>
-    <p class="tag">A VR journey through the history of spaceflight.</p>
-    <p>Starward is a documentary game for Meta Quest 3 and 3S. It moves players through the people, rockets and missions that took humanity to space, era by era, with narration and full-scale scenes.</p>
-    <p>It is made for families, and a kids mode is on by default.</p>
-    <div class="btns" style="margin-top:24px"><a class="btn p" href="starward/">Game page</a><a class="btn s" href="starward/privacy/">Privacy policy</a></div>
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Austin, Texas · VR Game Studio</p>
+      <h1>Worlds you can step inside.</h1>
+      <p class="lede">Hakumoo Studios builds handcrafted, family-friendly VR experiences for Meta Quest 3 and 3S — starting with <strong>Starward</strong>, a narrated journey through the history of spaceflight.</p>
+      <div class="actions">
+        <a class="btn primary" href="starward/">Explore Starward →</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="hero-frame">
+      <img src="img/shots/docking.jpg" width="1440" height="810" alt="Apollo and Soyuz spacecraft docking above Earth in Starward on Meta Quest, with Astra glowing between them">
+      <figcaption>
+        <span><strong>Starward</strong> · Apollo &amp; Soyuz above Earth</span>
+        <span>Meta Quest 3 &amp; 3S</span>
+      </figcaption>
+    </figure>
   </div>
-  <ul class="facts">
-    <li><b>Platform</b><span>Meta Quest 3 and 3S</span></li>
-    <li><b>Content</b><span>Three eras, 24 narrated chapters</span></li><li><b>Play time</b><span>About 1 hour 45 minutes</span></li><li><b>Format</b><span>Seated or standing</span></li>
-    <li><b>Audience</b><span>Families, kids mode on by default</span></li>
-    <li><b>Status</b><span>Coming soon to the Meta Horizon Store</span></li>
-  </ul>
-</div></section>
+</section>
 
-<section class="band contact" id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <div class="card"><dl>
-    <dt>Email</dt><dd><a href="mailto:starward@hakumoosolutions.com">starward@hakumoosolutions.com</a></dd>
-    <dt>Mail</dt><dd>5900 Balcones Dr Ste 100<br>Austin, TX 78731</dd>
-  </dl></div>
-</div></section>
+<section class="band sec" id="games">
+  <div class="wrap">
+    <p class="sec-label">Our Games</p>
+    <h2>Featured Release</h2>
+    <p class="sec-intro">Every experience we build is designed from the ground up for standalone VR — focused on sense of place, comfort, and stories worth sharing across generations.</p>
 
-<footer class="band"><div class="wrap"><span>Hakumoo Studios is the games label of Hakumoo Solutions LLC. © 2026</span><span><a href="starward/privacy/">Starward privacy policy</a> · <a href="https://www.hakumoosolutions.com">hakumoosolutions.com</a></span></div></footer>
+    <article class="showcase">
+      <div class="shot-strip">
+        <img src="img/shots/kepler.jpg" width="1440" height="810" loading="lazy" alt="Kepler by candlelight in Prague with Astra in the arched window">
+        <img src="img/shots/rice.jpg" width="1440" height="810" loading="lazy" alt="Rice Stadium in 1962 during President Kennedy's Moon speech">
+        <img src="img/shots/garden.jpg" width="1440" height="810" loading="lazy" alt="Starward night garden finale under the Milky Way">
+      </div>
+      <div class="showcase-body">
+        <div>
+          <span class="status-badge">Coming soon · Meta Horizon Store</span>
+          <h3 class="game-title">STARWARD</h3>
+          <p class="game-sub">A VR journey through the history of spaceflight.</p>
+          <p class="game-desc">Guided by Astra, a glowing star, step from a campfire 30,000 years ago into Vostok, Mercury, Gemini, and Apollo. <strong>Kids mode</strong> plays hands-free by default for families, while <strong>Adults mode</strong> adds hands-on moments like grabbing artifacts, aiming cameras, and flying the lunar lander.</p>
+          <div class="actions">
+            <a class="btn primary" href="starward/">Visit Starward page →</a>
+            <a class="btn ghost" href="starward/privacy/">Privacy policy</a>
+          </div>
+        </div>
+        <ul class="specs">
+          <li><b>Platform</b><span>Meta Quest 3 &amp; 3S</span></li>
+          <li><b>Story</b><span>3 eras · 24 chapters (35 episodes)</span></li>
+          <li><b>Play Time</b><span>About 1 hour 45 minutes</span></li>
+          <li><b>Modes &amp; Comfort</b><span>Seated or standing · Kids mode default</span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band sec" id="about">
+  <div class="wrap">
+    <p class="sec-label">How We Build</p>
+    <h2>Crafted for presence and families</h2>
+    <p class="sec-intro">Hakumoo Studios is an independent Texas studio focused on memorable, approachable VR titles that anyone in the room can enjoy on their very first headset session.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+        </div>
+        <h3>Full-Scale Presence</h3>
+        <p>Built natively for Meta Quest 3 and 3S so historic rooms, spacecraft cabins, and real night skies surround you at true human scale.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4L12 2z"/></svg>
+        </div>
+        <h3>Built for Families</h3>
+        <p>Comfortable seated play and zero-controller Kids mode by default — plus interactive Adults mode moments whenever you want to take the controls.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3>Story &amp; Craft First</h3>
+        <p>Real public-domain NASA recordings, accurate historical starfields, and privacy-respecting design with zero ads, accounts, or tracking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <div>
+        <p class="sec-label">Contact</p>
+        <h2>Say hello</h2>
+        <p>Questions about Starward, press inquiries, or family and classroom use? Drop us a note anytime.</p>
+      </div>
+      <div class="contact-meta">
+        <a class="btn primary" href="mailto:starward@hakumoosolutions.com">starward@hakumoosolutions.com</a>
+        <span class="contact-note">Austin, Texas · No mailing lists, just a real reply</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="foot-left">
+      <img src="img/logo-crescent-calf.svg" width="28" height="28" alt="">
+      <span>Hakumoo Studios is the games label of Hakumoo Solutions LLC · 5900 Balcones Dr Ste 100, Austin, TX 78731 · © 2026</span>
+    </div>
+    <div class="foot-links">
+      <a href="starward/">Starward</a>
+      <a href="starward/privacy/">Privacy policy</a>
+      <a href="https://www.hakumoosolutions.com">hakumoosolutions.com</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

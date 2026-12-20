@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Starward</title>
-<meta name="claude:search" content="Game page for Starward, a narrated VR journey through the history of spaceflight for Meta Quest 3 and 3S by Hakumoo Studios. It shows the title menu, the three eras and their chapters from ancient stargazers to Apollo, how the game plays for families, and links to the privacy policy. Night-sky design with brass-gold lettering, constellations and the Moon.">
+<meta name="claude:search" content="Game page for Starward, a narrated VR journey through the history of spaceflight for Meta Quest 3 and 3S by Hakumoo Studios. It shows in-game scenes, the three eras and their chapters from ancient stargazers to Apollo, how the game plays for families, and links to the privacy policy. Night-sky design with brass-gold lettering, constellations and the Moon.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Starward is a VR journey through the history of spaceflight for Meta Quest 3 and 3S, from a campfire 30,000 years ago to footprints on the Moon.">
+<meta name="description" content="Starward is a VR journey through the history of spaceflight for Meta Quest 3 and 3S, from a campfire 30,000 years ago to the Apollo–Soyuz handshake in orbit.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
@@ -47,13 +47,24 @@ h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;colo
 .era .n{font:600 14px/1 Cinzel,Georgia,serif;color:var(--gold)}
 .era h3{font:600 22px/1.2 Cinzel,Georgia,serif;margin:8px 0 4px}
 .era .sub{font-style:italic;color:var(--mute);margin:0 0 12px;font-size:16px}
-.era ol{margin:0;padding-left:1.3em;font-size:15.5px;line-height:1.6}
+.era ol{margin:0;padding:0;list-style:none;font-size:15.5px;line-height:1.35;counter-reset:c}
+.era li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:5px 0;counter-increment:c}
+.era li img{width:40px;height:40px}
+.era li span::before{content:counter(c) ". ";color:var(--gold2)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0;padding:0;list-style:none}
+.facts li{padding:18px 20px 18px 0}
+.facts b{display:block;font:600 12.5px/1.2 Cinzel,Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.gallery figure{margin:0;grid-column:span 2}
+.gallery figure.wide{grid-column:span 3}
+.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.gallery figcaption{font-size:14.5px;color:var(--mute);padding-top:8px}
 .next{margin-top:28px;color:var(--mute);font-style:italic}
 .split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
 .moon{height:clamp(90px,14vw,180px);background:url(../img/moon.jpg) center top/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 60%,transparent)}
 footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 16px 40px}
 footer a{color:var(--mute)}
-@media(max-width:860px){.hero .grid,.split{grid-template-columns:minmax(0,1fr)}.feats,.eras{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .grid,.split{grid-template-columns:minmax(0,1fr)}.feats,.eras{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:minmax(0,1fr)}.gallery figure,.gallery figure.wide{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -66,9 +77,9 @@ footer a{color:var(--mute)}
       <p class="tag">A VR journey through the history of spaceflight</p>
       <p class="lede">From a campfire 30,000 years ago to a handshake in orbit. Astra, a glowing star, guides you through history as every moment plays out around you.</p>
       <div class="btns"><span class="btn p" aria-disabled="true">Coming soon to Meta Horizon Store</span><a class="btn s" href="#eras">See the eras</a></div>
-      <p class="pill">For Meta Quest 3 and 3S</p>
+      <p class="pill">Narrated by Astra · For Meta Quest 3 and 3S</p>
     </div>
-    <figure class="shot" style="margin:0"><img src="../img/starward-title.jpg" width="1200" height="856" alt="Starward's title menu, a brass-framed star chart listing Era 1 chapters, floating above the Moon"></figure>
+    <figure class="shot" style="margin:0"><img src="../img/starward-hero.jpg" width="1400" height="916" alt="Night scene in Starward: Astra, a smiling glowing star, floats above a crowd of rocket pioneers labelled Newton, Goddard, Tsiolkovsky and Wernher von Braun"></figure>
   </div></div>
 </div>
 
@@ -77,26 +88,34 @@ footer a{color:var(--mute)}
   <p class="intro">Starward is a documentary you can stand in. Astra narrates every chapter, and the history happens at full scale around you.</p>
   <div class="feats">
     <div class="feat"><h3>Astra, your guide</h3><p>A glowing star who knows the whole story, from the first sky-watchers to the space race.</p></div>
-    <div class="feat"><h3>The real voices</h3><p>Real NASA mission audio and President Kennedy's own 1961 recording, wherever the original exists.</p></div>
+    <div class="feat"><h3>The real voices</h3><p>Real NASA mission audio, Mission Control and President Kennedy's own voice, wherever the original recording exists.</p></div>
     <div class="feat"><h3>Sit in the cabins</h3><p>Take your seat in Vostok, Mercury, Gemini and Apollo, and in the lunar module Aquarius.</p></div>
     <div class="feat"><h3>Stand on the Moon</h3><p>Follow Apollo 11 from launch morning to the moonwalk, then home again.</p></div>
     <div class="feat"><h3>A garden finale</h3><p>The story closes with the Apollo–Soyuz handshake in orbit, then a garden finale.</p></div>
-    <div class="feat"><h3>Made for families</h3><p>Kids mode is on by default. Play seated or standing, with subtitles throughout.</p></div>
+    <div class="feat"><h3>Made for families</h3><p>Kids mode is on by default and fully hands-free. Name labels show who's who, with subtitles throughout.</p></div>
   </div>
+  <ul class="facts" style="margin-top:40px">
+    <li><b>Headset</b>Meta Quest 3 and 3S</li>
+    <li><b>Comfort</b>Seated by default. No stick movement needed in Kids mode</li>
+    <li><b>Ages</b>Families. Kids mode is hands-free</li>
+    <li><b>Release</b>Coming soon to the Meta Horizon Store</li>
+  </ul>
 </div></section>
 
 <section class="band sec" id="eras"><div class="wrap">
   <h2>Three eras, twenty-four chapters</h2>
-  <p class="intro">Pick up any chapter from the title menu, or play straight through.</p>
+  <p class="intro">35 episodes in all, with Apollo 11 told in eight parts and Apollo 13 in five. Pick up any chapter from the title menu, or play straight through.</p>
   <div class="eras" id="eraList"></div>
-  <p class="next">Era 4, Living in Space, is on the way.</p>
 </div></section>
 
-<section class="band sec"><div class="wrap split">
-  <figure class="shot" style="margin:0"><img src="../img/starward-era3.jpg" width="1200" height="955" alt="Starward's title menu on Era 3, The Space Race, with the Apollo 11 landing chapter selected"></figure>
-  <div>
-    <h2>Apollo, step by step</h2>
-    <p class="intro" style="margin:0">Apollo 11 plays in eight parts, from launch morning to homecoming. Apollo 13 plays in five, from a routine flight to "We've had a problem" and the way home.</p>
+<section class="band sec" id="scenes"><div class="wrap">
+  <h2>Scenes from the journey</h2>
+  <p class="intro">Pictures from the game on Meta Quest. Apollo 11 plays in eight parts, from launch morning to homecoming. Apollo 13 plays in five, from a routine flight to "We've had a problem" and the long way home.</p>
+  <div class="gallery">
+    <figure class="wide"><img src="../img/shots/garden.jpg" width="1440" height="810" loading="lazy" alt="The finale: a night garden under the Milky Way where astronauts, cosmonauts and rocket pioneers gather, with Astra floating above"><figcaption>The finale garden, with everyone who got us there.</figcaption></figure>
+    <figure class="wide"><img src="../img/shots/docking.jpg" width="1440" height="810" loading="lazy" alt="Apollo and Soyuz spacecraft about to dock high above the Earth, with Astra between them and the player's gloved hands in view"><figcaption>Apollo and Soyuz dock above the Earth, 1975.</figcaption></figure>
+    <figure class="wide"><img src="../img/shots/rice.jpg" width="1440" height="810" loading="lazy" alt="Rice Stadium in 1962, packed with a crowd, the president's stage on the field"><figcaption>Rice Stadium, 1962: "We choose to go to the Moon."</figcaption></figure>
+    <figure class="wide"><img src="../img/shots/kepler.jpg" width="1440" height="810" loading="lazy" alt="An astronomer in a ruffled collar at a candlelit table by an arched window looking out over Prague at night, Astra glowing in the window"><figcaption>Kepler and Tycho by candlelight in Prague.</figcaption></figure>
   </div>
 </div></section>
 
@@ -106,11 +125,11 @@ footer a{color:var(--mute)}
 <script>
 {
   const eras=[
-    {n:'Era 1',t:'Watchers of the Sky',s:'Thirty thousand years of people looking up.',c:['Campfire, 30,000 years ago','Stonehenge at dawn','Sirius over the Nile','Babylon predicts an eclipse','Greece proves the Earth is round','Diving for the Antikythera machine','Ptolemy’s spinning sky']},
-    {n:'Era 2',t:'The Telescope and the Rocket',s:'From a Sun in the middle to a beep from space.',c:['Copernicus moves the Sun','Tycho’s new star','Kepler’s ellipses','Galileo’s telescope','Newton’s apple and cannon','The rocket dreamers','Sputnik']},
-    {n:'Era 3',t:'The Space Race',s:'From a dog in orbit to footprints on the Moon.',c:['First travellers','“Let’s go!”','The Mercury Seven','Seagull and the spacewalk','Meeting in orbit','Losses and the giant','Earthrise','Apollo 11, in eight parts','Apollo 13, in five parts','The handshake']}
+    {n:'Era 1',i:[1,2,3,4,5,6,7],t:'Watchers of the Sky',s:'Thirty thousand years of people looking up.',c:['Campfire, 30,000 years ago','Stonehenge at dawn','Sirius over the Nile','Babylon predicts an eclipse','Greece proves the Earth is round','Diving for the Antikythera machine','Ptolemy’s spinning sky']},
+    {n:'Era 2',i:[8,9,10,11,12,13,14],t:'The Telescope and the Rocket',s:'From a Sun in the middle to a beep from space.',c:['Copernicus moves the Sun','Tycho’s new star','Kepler’s ellipses','Galileo’s telescope','Newton’s apple and cannon','The rocket dreamers','Sputnik']},
+    {n:'Era 3',i:[15,16,17,18,19,20,21,22,30,35],t:'The Space Race',s:'From a dog in orbit to footprints on the Moon.',c:['First travellers','“Let’s go!”','The Mercury Seven','Seagull and the spacewalk','Meeting in orbit','Losses and the giant','Earthrise','Apollo 11, in eight parts','Apollo 13, in five parts','The handshake']}
   ];
-  document.getElementById('eraList').innerHTML=eras.map(e=>`<div class="era"><span class="n">${e.n}</span><h3>${e.t}</h3><p class="sub">${e.s}</p><ol>${e.c.map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join('');
+  document.getElementById('eraList').innerHTML=eras.map(e=>`<div class="era"><span class="n">${e.n}</span><h3>${e.t}</h3><p class="sub">${e.s}</p><ol>${e.c.map((x,k)=>`<li><img src="../img/icons/ch${String(e.i[k]).padStart(2,'0')}.png" width="40" height="40" alt="" loading="lazy"><span>${x}</span></li>`).join('')}</ol></div>`).join('');
   const svg=document.getElementById('stars');
   let s=7;const r=()=>((s=(s*16807)%2147483647)/2147483647);
   const draw=()=>{s=7;const w=svg.clientWidth,h=svg.clientHeight;let out='';

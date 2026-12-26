@@ -48,6 +48,8 @@ a{color:var(--gold)}a:focus-visible,button:focus-visible{outline:2px solid var(-
 .pill{font-size:14px;color:var(--mute);margin-top:16px}
 .shot{border-radius:2px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000}
 h2{font:600 clamp(26px,3.4vw,40px)/1.1 Cinzel,Georgia,serif;margin:0 0 10px;color:var(--gold);letter-spacing:.02em}
+.trailer{margin:0;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(167,122,53,.12),0 30px 70px -20px #000;background:#000}
+.trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9}
 .sec{padding-block:clamp(40px,6vw,88px);border-top:1px solid rgba(226,184,102,.18)}
 .intro{max-width:62ch;color:var(--mute);margin:0 0 32px}
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -86,19 +88,30 @@ footer a{color:var(--mute)}
 <body>
 <div class="hero">
   <svg class="stars" id="stars" aria-hidden="true"></svg>
-  <div class="band"><div class="wrap top"><a class="back" href="../"><img src="../img/logo-hakumoo-mark.svg" width="31" height="18" alt="">← Hakumoo Studios</a><nav aria-label="Starward"><a href="#eras">Eras</a><a href="#scenes">Scenes</a><a href="privacy/">Privacy</a></nav></div></div>
+  <div class="band"><div class="wrap top"><a class="back" href="../"><img src="../img/logo-hakumoo-mark.svg" width="31" height="18" alt="">← Hakumoo Studios</a><nav aria-label="Starward"><a href="#trailer">Trailer</a><a href="#eras">Eras</a><a href="#scenes">Scenes</a><a href="privacy/">Privacy</a></nav></div></div>
   <div class="band"><div class="wrap grid">
     <div>
       <p class="badge">Coming soon to Meta Horizon Store</p>
       <h1 class="word">STARWARD</h1>
       <p class="tag">A VR journey through the history of spaceflight</p>
       <p class="lede">From a campfire 30,000 years ago to a handshake in orbit. Astra, a glowing star, guides you through history as every moment plays out at full scale around you.</p>
-      <div class="btns"><a class="btn p" href="#eras">See the eras</a><a class="btn s" href="#scenes">View scenes</a></div>
+      <div class="btns"><a class="btn p" href="#trailer">Watch the trailer</a><a class="btn s" href="#eras">See the eras</a></div>
       <p class="pill">Narrated by Astra · For Meta Quest 3 and 3S</p>
     </div>
     <figure class="shot" style="margin:0"><img src="../img/shots/menu.jpg" width="1440" height="900" alt="Starward's title menu: Astra, a smiling glowing star, beside dark glass panels with gold corners listing Era 1 chapters and settings, under gold astrolabe rings and a crescent Moon"></figure>
   </div></div>
 </div>
+
+<section class="band sec" id="trailer"><div class="wrap">
+  <h2>Watch the trailer</h2>
+  <p class="intro">80 seconds, narrated by Astra. Turn the sound on.</p>
+  <figure class="trailer">
+    <video controls playsinline preload="none" width="1920" height="1080" poster="../img/trailer-poster.jpg" aria-label="Starward trailer, 80 seconds">
+      <source src="../video/starward-trailer.mp4" type="video/mp4">
+      <track kind="captions" src="../video/starward-trailer.vtt" srclang="en" label="English">
+    </video>
+  </figure>
+</div></section>
 
 <section class="band sec"><div class="wrap">
   <h2>Step inside the story</h2>
